@@ -8,7 +8,7 @@ const app = express();
 
 app.use(cors({
     origin: [
-        "https://github.com/asmitagraphan20/ShopEase-Ecommerce"
+        "https://shopease-backend-5m2s.onrender.com"
     ]
 }));
 
