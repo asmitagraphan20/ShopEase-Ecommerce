@@ -1,4 +1,4 @@
-const PRODUCT_API_URL = "http://localhost:5000/api";
+const PRODUCT_API_URL = "https://shopease-backend-5m2s.onrender.com";
 
 const params = new URLSearchParams(window.location.search);
 const productId = params.get("id");

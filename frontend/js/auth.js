@@ -1,4 +1,4 @@
-const API_URL = "http://localhost:5000/api";
+const API_URL = "https://shopease-backend-5m2s.onrender.com";
 
 
 // USER REGISTRATION

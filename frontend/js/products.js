@@ -1,4 +1,4 @@
-const PRODUCT_API_URL = "http://localhost:5000/api";
+const PRODUCT_API_URL = "https://shopease-backend-5m2s.onrender.com";
 
 // Display Products
 async function loadProducts() {

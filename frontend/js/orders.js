@@ -1,4 +1,4 @@
-const ORDER_API_URL = "http://localhost:5000/api";
+const ORDER_API_URL = "https://shopease-backend-5m2s.onrender.com";
 
 async function loadOrders() {
 
