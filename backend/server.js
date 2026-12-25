@@ -8,7 +8,7 @@ const app = express();
 
 app.use(cors({
     origin: [
-        "https://shopease-backend-5m2s.onrender.com"
+        "https://shopease-frontend-5c0k.onrender.com"
     ]
 }));
 
