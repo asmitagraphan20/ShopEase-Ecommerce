@@ -1,4 +1,4 @@
-const ADMIN_API_URL = "https://shopease-backend-5m2s.onrender.com";
+const ADMIN_API_URL = "https://shopease-backend-5m2s.onrender.com/api";
 
 document.getElementById("adminLoginForm")
 .addEventListener("submit", async function(event) {

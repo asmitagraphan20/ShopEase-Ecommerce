@@ -1,4 +1,4 @@
-const ADMIN_PRODUCT_API = "https://shopease-backend-5m2s.onrender.com";
+const ADMIN_PRODUCT_API = "https://shopease-backend-5m2s.onrender.com/api";
 
 const user = JSON.parse(localStorage.getItem("user"));
 const token = localStorage.getItem("token");

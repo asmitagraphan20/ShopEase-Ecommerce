@@ -1,4 +1,4 @@
-const CART_API_URL = "https://shopease-backend-5m2s.onrender.com";
+const CART_API_URL = "https://shopease-backend-5m2s.onrender.com/api";
 
 async function loadCart() {
 

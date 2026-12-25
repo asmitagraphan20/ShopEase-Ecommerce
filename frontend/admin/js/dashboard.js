@@ -1,4 +1,4 @@
-const API_URL = "https://shopease-backend-5m2s.onrender.com";
+const API_URL = "https://shopease-backend-5m2s.onrender.com/api";
 
 const adminUser = JSON.parse(localStorage.getItem("user"));
 const token = localStorage.getItem("token");
