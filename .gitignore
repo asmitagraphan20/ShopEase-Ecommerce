@@ -1,0 +1,13 @@
+# Node modules
+node_modules/
+backend/node_modules/
+
+# Environment variables
+.env
+backend/.env
+
+# Logs
+*.log
+
+# Temporary files
+.DS_Store

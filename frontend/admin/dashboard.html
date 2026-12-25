@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - ShopEase</title>
+    <link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+
+    <div class="admin-container">
+
+        <aside class="sidebar">
+            <h2>ShopEase Admin</h2>
+
+            <a href="dashboard.html">Dashboard</a>
+            <a href="products.html">Manage Products</a>
+            <a href="orders.html">Manage Orders</a>
+            <a href="users.html">Manage Users</a>
+            <a href="../index.html">Visit Website</a>
+            <button onclick="logout()" class="logout-btn">
+                Logout
+            </button>
+        </aside>
+
+        <main class="main-content">
+
+            <h1>Admin Dashboard</h1>
+            <p>Welcome to ShopEase Admin Panel!</p>
+
+            <!-- Statistics -->
+            <div class="dashboard-cards">
+
+                <div class="dashboard-card">
+                    <h3>Total Products</h3>
+                    <h2 id="totalProducts">0</h2>
+                </div>
+
+                <div class="dashboard-card">
+                    <h3>Total Orders</h3>
+                    <h2 id="totalOrders">0</h2>
+                </div>
+
+                <div class="dashboard-card">
+                    <h3>Total Users</h3>
+                    <h2 id="totalUsers">0</h2>
+                </div>
+
+                <div class="dashboard-card">
+                    <h3>Pending Orders</h3>
+                    <h2 id="pendingOrders">0</h2>
+                </div>
+
+            </div>
+
+            <!-- Quick Links -->
+            <h2>Quick Actions</h2>
+
+            <div class="quick-actions">
+                <a href="products.html">Manage Products</a>
+                <a href="orders.html">Manage Orders</a>
+                <a href="users.html">Manage Users</a>
+            </div>
+
+            <!-- Recent Orders -->
+            <h2 class="recent-heading">Recent Orders</h2>
+
+            <div id="recentOrders">
+                Loading recent orders...
+            </div>
+
+        </main>
+
+    </div>
+
+    <script src="js/dashboard.js"></script>
+    <script src="js/admin-common.js"></script>
+
+</body>
+</html>

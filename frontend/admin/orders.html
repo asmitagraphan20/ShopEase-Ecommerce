@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Orders - ShopEase</title>
+    <link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+
+    <div class="sidebar">
+        <h2>ShopEase Admin</h2>
+
+        <a href="dashboard.html">Dashboard</a>
+        <a href="products.html">Manage Products</a>
+        <a href="orders.html">Manage Orders</a>
+        <a href="users.html">Manage Users</a>
+        <a href="../index.html">Visit Website</a>
+        <button onclick="logout()" class="logout-btn">
+            Logout
+        </button>
+    </div>
+
+    <div class="main-content">
+
+        <h1>Manage Customer Orders</h1>
+
+        <div id="ordersContainer">
+            Loading orders...
+        </div>
+
+    </div>
+
+    <script src="js/orders.js"></script>
+    <script src="js/admin-common.js"></script>
+
+</body>
+</html>
