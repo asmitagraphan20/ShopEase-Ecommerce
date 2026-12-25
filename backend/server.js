@@ -6,7 +6,12 @@ require("dotenv").config();
 
 const app = express();
 
-app.use(cors());
+app.use(cors({
+    origin: [
+        "https://github.com/asmitagraphan20/ShopEase-Ecommerce"
+    ]
+}));
+
 app.use(express.json());
 
 // User Routes
